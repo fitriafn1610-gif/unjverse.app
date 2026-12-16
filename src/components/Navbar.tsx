@@ -101,14 +101,15 @@ export const Navbar: React.FC = () => {
 
         {/* Zone 3: Primary CTA + Mobile Toggle */}
         <div className="flex items-center gap-3 shrink-0">
-          <button
-            type="button"
-            onClick={() => scrollToSection('features')}
+          <a
+            href="https://unjverse.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center gap-2 rounded-xl bg-[#F7D84A] px-4 py-2 text-sm font-semibold text-[#183B32] shadow-sm transition-all duration-150 hover:bg-[#fae26d] active:scale-[0.98] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             <span>Explore Events</span>
             <ArrowRight className="w-4 h-4" aria-hidden="true" />
-          </button>
+          </a>
 
           <button
             type="button"
@@ -146,14 +147,16 @@ export const Navbar: React.FC = () => {
                 </a>
               );
             })}
-            <button
-              type="button"
-              onClick={() => scrollToSection('features')}
+            <a
+              href="https://unjverse.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setMobileOpen(false)}
               className="mt-2 flex w-full items-center justify-center gap-2 rounded-xl bg-[#F7D84A] px-4 py-2.5 text-sm font-semibold text-[#183B32] shadow-sm transition-colors hover:bg-[#fae26d] cursor-pointer"
             >
               <span>Explore Events</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
-            </button>
+            </a>
           </nav>
         </div>
       )}

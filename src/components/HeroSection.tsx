@@ -5,13 +5,6 @@ import { WaveDivider } from './BrandVisuals';
 import { HeroPhone3D } from './HeroPhone3D';
 
 export const HeroSection: React.FC = () => {
-  const scrollTo = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  };
-
   return (
     <section
       id="home"
@@ -46,14 +39,15 @@ export const HeroSection: React.FC = () => {
 
             {/* Primary Action Button */}
             <div className="mt-4 sm:mt-6 lg:mt-8 flex flex-wrap items-center gap-2 sm:gap-3.5">
-              <button
-                type="button"
-                onClick={() => scrollTo('about')}
+              <a
+                href="https://unjverse.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 sm:gap-2 rounded-xl sm:rounded-2xl bg-[#F7D84A] px-3 py-2 sm:px-5 sm:py-3 lg:px-6 lg:py-3.5 text-[11px] sm:text-sm lg:text-base font-bold text-[#183B32] shadow-[0_8px_20px_-8px_rgba(247,216,74,0.8)] transition-all duration-150 hover:bg-[#fae26d] hover:-translate-y-0.5 active:translate-y-0 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006B4F]"
               >
                 <span>Explore UNJVERSE</span>
                 <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden="true" />
-              </button>
+              </a>
             </div>
           </motion.div>
 
