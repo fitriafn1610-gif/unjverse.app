@@ -1,0 +1,6 @@
+{
+  "name": "UNJVERSE — Every Events, One Universe",
+  "description": "Platform digital yang mengintegrasikan berbagai informasi kegiatan, tiket acara, dan dokumentasi di lingkungan Universitas Negeri Jakarta (UNJ).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
